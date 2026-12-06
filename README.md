@@ -1,6 +1,3 @@
-Вот английская версия в одном блоке кода. Нажмите кнопку копирования в углу блока, и текст скопируется целиком.
-
-````markdown
 # ShortVideo Script AI
 
 A service for analyzing short-form videos (TikTok, Instagram Reels, YouTube Shorts) and generating ready-to-use scripts based on speech transcription.
@@ -149,4 +146,3 @@ CMD ["npm", "start"]
 ## License
 
 MIT
-````
